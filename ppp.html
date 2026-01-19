@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Ulang Tahun Asti Rahayu</title>
+  <link rel="stylesheet" href="ppp.css">
+  <link rel="preload" href="lagu.mp3" as="audio">
+</head>
+<body>
+  <div class="bg-overlay"></div>
+  <main class="card">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">19 tahun penuh cerita</p>
+        <h1>Selamat Ulang Tahun, <span class="highlight">Asti Rahayu</span>!</h1>
+        <p class="lede">Semoga langit selalu berwarna senja paling indah untukmu, dengan tawa ringan dan hati yang selalu hangat.</p>
+        <div class="controls">
+          <button id="toggleMusic" class="btn primary">Putar Lagu</button>
+          <span class="hint">Putar lagu biar suasananya makin romantis 🌸</span>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="foto1.jpg" alt="Asti tersenyum" class="frame">
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="gallery-photo">
+        <img src="foto2.jpg" alt="Momen cantik Asti" class="frame">
+      </div>
+      <div class="gallery-copy">
+        <h2>Doa & Harapan</h2>
+        <p>Semoga setiap langkahmu ringan, setiap harimu dipeluk tenang, dan setiap mimpimu menemukan jalan pulang. Terima kasih sudah menjadi warna manis di hidupku dulu.</p>
+        <ul class="wish-list">
+          <li>Semoga bahagia tumbuh seperti bunga liar—indah, bebas, dan tak terhentikan.</li>
+          <li>Semoga impianmu menetas jadi kenyataan yang lembut.</li>
+          <li>Semoga dikelilingi orang-orang yang menjagamu setulus kamu menjaga mereka.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cake">
+      <div class="cake-plate" id="cakePlate" role="button" tabindex="0" aria-label="Ketuk kue untuk meniup lilin">
+        <div class="cake-body">
+          <div class="frosting"></div>
+          <div class="layer"></div>
+          <div class="layer"></div>
+        </div>
+        <div class="candle">
+          <div class="flame" id="flame"></div>
+        </div>
+        <div class="number">19</div>
+      </div>
+      <p class="cake-note">Tiup lilinnya, Asti! Semoga setiap doa terbang tinggi bersama nyala kecil ini.</p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+  <audio id="music" src="lagu.mp3"></audio>
+  <script src="ppp.js"></script>
+</body>
+</html>
